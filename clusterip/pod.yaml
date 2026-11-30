@@ -1,0 +1,13 @@
+apiVersion:  V1
+kind:  Pod
+metadata:
+  name:  mypod
+  labels:
+    app:  myapp
+  namespace:  dev  
+spec:
+  container:
+    -name:  nginx-container
+     image:  nginx-container
+     ports:
+       - containerPort:  80 

@@ -1,0 +1,14 @@
+apiVersion:  V1
+kind:  Service
+metadata:
+  name:  ci-svc
+  namespace:  dev
+spec:
+  type: ClusterIP
+  selector: 
+    app:  myapp
+  ports:
+    - name:  http-ports
+      protocol:  TCP
+      port:  80
+      targetPort:  80  
