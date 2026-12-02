@@ -15,4 +15,4 @@ spec:
       - name: nginx-container
         image: nginx:latest
         ports:
-        - containerPort: 80s
+        - containerPort: 80
