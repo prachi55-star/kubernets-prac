@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: ReplicaSet 
+metadata: 
+  name: my-rs
+spec: 
+  replicas: 4
+  selector:
+    matchLabels:
+      app: tomcat
+#    matchExpressions:
+#      - key: app
+#        operator: In
+#        values:
+#          - nginx
+#          - tomcat
+  template: 
+    metadata: 
+      labels:
+        app: tomcat
+    spec:
+      containers:
+      - name: nginx-container
+        image: nginx:latest
+        ports:
+        - containerPort: 80
